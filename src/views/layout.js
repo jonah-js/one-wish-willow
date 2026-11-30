@@ -7,6 +7,7 @@ export function renderLayout({
   body,
   image,
   imageAlt,
+  openGraphType = "website",
   noIndex = false,
   isStatusPage = false
 }) {
@@ -79,6 +80,7 @@ export function renderLayout({
         </div>
         <div class="footer-links">
           <a href="/product">Product</a>
+          <a href="/stories">Stories</a>
           <a href="/#faq">FAQ</a>
           <a href="/impressum">Impressum</a>
         </div>
@@ -113,7 +115,7 @@ export function renderLayout({
     <meta name="msapplication-TileColor" content="#30090d">
 
     <!-- Open Graph for Rich Social & Search Snippets -->
-    <meta property="og:type" content="product">
+    <meta property="og:type" content="${openGraphType}">
     <meta property="og:site_name" content="One Wish Willow | Obsession Prop Replica Shop">
     <meta property="og:title" content="${title}">
     <meta property="og:description" content="${description}">

@@ -15,8 +15,8 @@ export function renderArticlePage(slug) {
     "image": [
       `https://onewishwillow.com${article.image}`
     ],
-    "datePublished": "2026-10-01T08:00:00+00:00",
-    "dateModified": "2026-10-02T12:00:00+00:00",
+    "datePublished": article.datePublished,
+    "dateModified": article.dateModified,
     "author": {
       "@type": "Organization",
       "name": "One Wish Willow Editorial Team"
@@ -102,6 +102,7 @@ export function renderArticlePage(slug) {
     canonical: `https://onewishwillow.com/stories/${article.slug}`,
     image: article.image.startsWith("http") ? article.image : `https://onewishwillow.com${article.image}`,
     imageAlt: article.title,
+    openGraphType: "article",
     structuredData,
     body
   });

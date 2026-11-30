@@ -7,6 +7,8 @@
     keywords: "One Wish Willow Obsession, Curry Barker Obsession movie, Inde Navarrette Nikki chocolate, TABI Cat Curiosities, Obsession film prop, Make a Wish Chocolate, sweet treat for your wish, The Film Theorists One Wish Willow",
     readTime: "5 min read",
     date: "October 2026",
+    datePublished: "2026-10-01T08:00:00+00:00",
+    dateModified: "2026-10-02T12:00:00+00:00",
     image: "/assets/inde-navarrette-obsession-chocolate.jpg",
     excerpt: "How a deceptively sweet chocolate bar and an ancient willow branch became the terrifying centerpiece of Curry Barker's breakout psychological horror thriller.",
     content: `
@@ -42,6 +44,8 @@
     keywords: "One Wish Willow rules, how does the one wish willow work, you only get one wish, TABI Cat Curiosities rules, Obsession wishing ritual, can you break the one wish willow curse",
     readTime: "4 min read",
     date: "October 2026",
+    datePublished: "2026-10-01T08:00:00+00:00",
+    dateModified: "2026-10-02T12:00:00+00:00",
     image: "/assets/product-cinematic.png",
     excerpt: "No resurrection. No time travel. No immortality. Unpack the immutable laws inscribed upon the One Wish Willow packaging and what happens when the branch snaps.",
     content: `
@@ -78,6 +82,8 @@
     keywords: "One Wish Willow prop design, Obsession movie replica prop, vintage candy bar prop, TABI Cat Curiosities design, Sweet treat for your wish prop, Inde Navarrette prop",
     readTime: "4 min read",
     date: "October 2026",
+    datePublished: "2026-10-01T08:00:00+00:00",
+    dateModified: "2026-10-02T12:00:00+00:00",
     image: "/assets/product-lifestyle.png",
     excerpt: "How production designers blended retro 1950s confectionery charm with dark psychological thriller dread to craft cinema's most memorable candy prop.",
     content: `
@@ -101,6 +107,117 @@
         <h3>Own a Piece of Cult Cinema History</h3>
         <p>Don't miss the chance to display the One Wish Willow on your shelf or gift it at your next film night.</p>
         <a class="button primary" href="/product">Get Your Replica Boxed Set ($26) &rarr;</a>
+      </div>
+    `
+  },
+  {
+    slug: "one-wish-willow-symbolism-and-the-monkeys-paw",
+    title: "The One Wish Willow and the Monkey's Paw: Why Wish Stories Turn Dark",
+    metaTitle: "One Wish Willow Symbolism: The Monkey's Paw Wish-Horror Tradition",
+    metaDescription: "Explore how the One Wish Willow uses the classic wish-gone-wrong idea: a simple request, an unsettling result, and the cost of trying to control another person's choices.",
+    keywords: "One Wish Willow symbolism, Monkey's Paw horror, wish gone wrong stories, Obsession film themes, cursed wish artifact, horror movie analysis",
+    readTime: "5 min read",
+    date: "November 2026",
+    datePublished: "2026-11-30T08:00:00+00:00",
+    dateModified: "2026-11-30T08:00:00+00:00",
+    image: "/assets/product-cinematic.png",
+    excerpt: "A closer look at the wish-gone-wrong tradition and why the One Wish Willow feels unsettling even before its consequences appear.",
+    content: `
+      <h2>Why a Wish Is Such an Effective Horror Premise</h2>
+      <p>A wish begins with an appealing promise: one sentence might change everything. Horror changes the question from “What would you wish for?” to “What did you fail to consider?” The tension comes from the gap between a person's intention and the exact words they chose.</p>
+      <p>The One Wish Willow belongs to this broad tradition of cautionary wish stories. Like the familiar <em>Monkey's Paw</em> setup, its central object makes an impossible desire feel close enough to touch, while the story asks what a wish can take away. This is a thematic comparison, not a claim that the two stories share the same rules or origin.</p>
+
+      <h2>The Object Makes the Choice Physical</h2>
+      <p>A spoken wish can feel abstract. A small object gives that decision weight: someone holds it, separates it, and commits to a moment they cannot simply take back. The One Wish Willow's candy presentation adds another layer. Its cheerful wrapper suggests an ordinary treat, creating a sharp contrast with the unease attached to the wish inside.</p>
+
+      <h2>Intent Is Not the Same as Consent</h2>
+      <p>One reason wish horror can be more disturbing than a simple twist is that consequences often affect people other than the wisher. In <em>Obsession</em>, that premise invites viewers to consider the difference between wanting affection and having the freedom to choose it. The horror is not only that a wish goes wrong; it is that another person's agency becomes part of the price.</p>
+
+      <h2>Questions to Keep in Mind on a Rewatch</h2>
+      <ul class="article-rules-list">
+        <li>What does the wisher say, and what do they actually mean?</li>
+        <li>Who has control after the wish is made?</li>
+        <li>Does the object's friendly appearance make the choice feel safer than it is?</li>
+        <li>What would a responsible wish need to account for?</li>
+      </ul>
+      <p>Thinking through those questions makes the prop more than a plot device. It becomes a compact symbol of desire, control, and the danger of treating another person's feelings as something to obtain.</p>
+      <div class="article-cta-box">
+        <h3>A Display Piece for Wish-Horror Fans</h3>
+        <p>The One Wish Willow replica brings the film's distinctive candy-and-curse visual contrast to a shelf or movie-night display.</p>
+        <a class="button primary" href="/product">View the One Wish Willow Set &rarr;</a>
+      </div>
+    `
+  },
+  {
+    slug: "one-wish-willow-replica-display-and-care",
+    title: "How to Display and Care for a One Wish Willow Replica",
+    metaTitle: "One Wish Willow Replica Display Guide: Shelf, Lighting & Care",
+    metaDescription: "Make a One Wish Willow replica part of a horror collection with practical display ideas for lighting, placement, dust protection, and keeping its vintage-style box in good condition.",
+    keywords: "One Wish Willow replica display, horror prop collection, movie prop care, collectible prop shelf ideas, One Wish Willow box, Obsession replica",
+    readTime: "4 min read",
+    date: "November 2026",
+    datePublished: "2026-11-30T08:00:00+00:00",
+    dateModified: "2026-11-30T08:00:00+00:00",
+    image: "/assets/product-lifestyle.png",
+    excerpt: "Simple, practical ways to display the One Wish Willow replica while protecting its box and keeping the prop easy to enjoy.",
+    content: `
+      <h2>Choose a Stable, Visible Spot</h2>
+      <p>A small prop can disappear on a crowded shelf. Give the One Wish Willow replica enough clear space to make its two-part shape and triangular presentation box easy to see. Place it on a level surface away from busy edges, direct sunlight, heaters, and places where it could be knocked over.</p>
+
+      <h2>Use Light to Show the Shape</h2>
+      <p>Soft room lighting usually shows a dark prop more clearly than a harsh spotlight. If you use a shelf light, angle it so reflections do not hide the surface. Keep light sources cool and at a comfortable distance, especially if the box is part of the display.</p>
+
+      <h2>Protect the Packaging</h2>
+      <ul class="article-rules-list">
+        <li>Keep the box dry and away from direct sun to reduce fading and wear.</li>
+        <li>Handle it with clean, dry hands and support the base when moving it.</li>
+        <li>Dust gently with a soft, dry cloth; avoid household cleaners and solvents.</li>
+        <li>If you store the set, use a clean, dry location and avoid placing heavy objects on top.</li>
+      </ul>
+
+      <h2>Build a Cohesive Horror Shelf</h2>
+      <p>The retro confectionery look pairs naturally with vintage-inspired labels, classic horror books, or other small film collectibles. Keep neighboring objects from pressing against the presentation box, and leave enough room to remove the set without rearranging the whole shelf.</p>
+      <p>These are general display suggestions. Follow any care instructions supplied with your specific replica, and avoid using the prop in a way that could damage its connector or packaging.</p>
+      <div class="article-cta-box">
+        <h3>Add the Prop to Your Collection</h3>
+        <p>Explore the One Wish Willow replica set and its vintage-style triangular presentation box.</p>
+        <a class="button primary" href="/product">See the Replica Set &rarr;</a>
+      </div>
+    `
+  },
+  {
+    slug: "one-wish-willow-horror-movie-night-ideas",
+    title: "One Wish Willow Movie Night: A Simple Horror-Themed Setup",
+    metaTitle: "One Wish Willow Movie Night Ideas for Obsession Fans",
+    metaDescription: "Plan a low-effort horror movie night inspired by the One Wish Willow: set a retro mood, make a themed snack table, and use the prop replica as a conversation piece.",
+    keywords: "One Wish Willow movie night, Obsession movie night ideas, horror film night setup, retro horror party ideas, One Wish Willow prop replica",
+    readTime: "4 min read",
+    date: "November 2026",
+    datePublished: "2026-11-30T08:00:00+00:00",
+    dateModified: "2026-11-30T08:00:00+00:00",
+    image: "/assets/one-wish-willow-box-hands.jpg",
+    excerpt: "A relaxed watch-party plan with a retro candy-counter feel, a focused viewing setup, and a few questions for the post-film conversation.",
+    content: `
+      <h2>Set the Mood Without Overcomplicating It</h2>
+      <p>Start with a comfortable viewing area, dim indirect lighting, and a clear view of the screen. A restrained retro palette in the snack area can nod to the One Wish Willow's vintage candy presentation without turning the room into a full set build.</p>
+
+      <h2>Make a Small, Easy Snack Table</h2>
+      <p>Choose a few familiar sweets, popcorn, and drinks that guests can reach without blocking the screen. Use simple labels or a small tray to create a vintage counter feel. Keep food and drinks separate from collectible props and their packaging.</p>
+
+      <h2>Use the Replica as a Conversation Piece</h2>
+      <p>Place the One Wish Willow replica somewhere visible before the film starts, but away from spills and the edge of the table. After the credits, it can lead into a conversation about the story's wish premise, the way the prop's cheerful look contrasts with its role, and which details stood out on screen.</p>
+
+      <h2>Three Questions for After the Film</h2>
+      <ul class="article-rules-list">
+        <li>Which moment changed how you understood the wish?</li>
+        <li>Did the candy-style presentation make the artifact feel more inviting or more unsettling?</li>
+        <li>What would you have done differently if offered one wish?</li>
+      </ul>
+      <p>Keep the setup comfortable and the discussion spoiler-aware if some guests have not seen the film. The best themed night is one where the story, not the decorations, stays at the center.</p>
+      <div class="article-cta-box">
+        <h3>Bring the Film's Prop Look to Your Shelf</h3>
+        <p>See the One Wish Willow replica set and its vintage-style presentation box.</p>
+        <a class="button primary" href="/product">Explore the Prop Set &rarr;</a>
       </div>
     `
   }

@@ -8,6 +8,7 @@ import { renderImpressumPage } from "./src/views/impressumPage.js";
 import { renderSuccessPage } from "./src/views/successPage.js";
 import { renderCancelPage } from "./src/views/cancelPage.js";
 import { generateSitemapXml } from "./src/views/sitemap.js";
+import { renderStoriesHub } from "./src/views/storiesHub.js";
 
 const publicDir = resolve(process.cwd(), "public");
 const port = Number(process.env.PORT || 3000);
@@ -31,6 +32,7 @@ const staticRoutes = new Map([
   ["/", renderHomePage],
   ["/product", renderProductPage],
   ["/impressum", renderImpressumPage],
+  ["/stories", renderStoriesHub],
   ["/success", renderSuccessPage],
   ["/cancel", renderCancelPage]
 ]);
@@ -78,11 +80,7 @@ createServer((req, res) => {
 
   // Dynamic XML Sitemap (Automatically includes all articles from articles.js, host-aware)
   if (pathname === "/sitemap.xml") {
-    const rawHost = req.headers["x-forwarded-host"] || req.headers.host || "onewishwillow.com";
-    const host = rawHost.split(",")[0].trim();
-    const proto = req.headers["x-forwarded-proto"] || (host.startsWith("localhost") || host.startsWith("127.0.0.1") ? "http" : "https");
-    const baseUrl = `${proto}://${host}`;
-    const xml = generateSitemapXml(baseUrl);
+    const xml = generateSitemapXml("https://onewishwillow.com");
     const buffer = Buffer.from(xml, "utf8");
     res.writeHead(200, {
       "Content-Type": "application/xml; charset=utf-8",
@@ -113,12 +111,7 @@ createServer((req, res) => {
     return;
   }
 
-  // Dynamic Stories/Article Routes: /stories/:slug (Only from Google entry / direct links)
-  if (pathname === "/stories" || pathname === "/stories/") {
-    res.writeHead(301, { "Location": "/product" });
-    res.end();
-    return;
-  }
+  // Dynamic article routes: /stories/:slug
   if (pathname.startsWith("/stories/")) {
     const slug = pathname.slice("/stories/".length);
     const html = renderArticlePage(slug);

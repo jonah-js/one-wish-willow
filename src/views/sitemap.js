@@ -11,12 +11,9 @@ function escapeXml(unsafe) {
 }
 
 export function generateSitemapXml(baseUrl = "https://onewishwillow.com") {
-  const today = new Date().toISOString().split("T")[0];
-
   const staticPages = [
     {
       loc: `${baseUrl}/`,
-      lastmod: today,
       changefreq: "weekly",
       priority: "1.0",
       images: [
@@ -34,7 +31,6 @@ export function generateSitemapXml(baseUrl = "https://onewishwillow.com") {
     },
     {
       loc: `${baseUrl}/product`,
-      lastmod: today,
       changefreq: "weekly",
       priority: "0.95",
       images: [
@@ -50,9 +46,14 @@ export function generateSitemapXml(baseUrl = "https://onewishwillow.com") {
     },
     {
       loc: `${baseUrl}/impressum`,
-      lastmod: today,
       changefreq: "yearly",
       priority: "0.3",
+      images: []
+    },
+    {
+      loc: `${baseUrl}/stories`,
+      changefreq: "monthly",
+      priority: "0.8",
       images: []
     }
   ];
@@ -60,7 +61,7 @@ export function generateSitemapXml(baseUrl = "https://onewishwillow.com") {
   // Automatically include all articles defined in articles.js
   const articlePages = articles.map(article => ({
     loc: `${baseUrl}/stories/${article.slug}`,
-    lastmod: today,
+    lastmod: article.dateModified ? article.dateModified.split("T")[0] : undefined,
     changefreq: "monthly",
     priority: "0.85",
     images: article.image ? [
@@ -75,20 +76,20 @@ export function generateSitemapXml(baseUrl = "https://onewishwillow.com") {
   const allPages = [...staticPages, ...articlePages];
 
   const urlElements = allPages.map(page => {
+    const lastmodXml = page.lastmod ? `\n    <lastmod>${escapeXml(page.lastmod)}</lastmod>` : "";
     let imagesXml = "";
     if (page.images && page.images.length > 0) {
       imagesXml = "\n" + page.images.map(img => {
         let captionXml = img.caption ? `\n      <image:caption>${escapeXml(img.caption)}</image:caption>` : "";
         return `    <image:image>
-      <image:loc>${img.loc}</image:loc>
+      <image:loc>${escapeXml(img.loc)}</image:loc>
       <image:title>${escapeXml(img.title)}</image:title>${captionXml}
     </image:image>`;
       }).join("\n");
     }
 
     return `  <url>
-    <loc>${page.loc}</loc>
-    <lastmod>${page.lastmod}</lastmod>
+    <loc>${escapeXml(page.loc)}</loc>${lastmodXml}
     <changefreq>${page.changefreq}</changefreq>
     <priority>${page.priority}</priority>${imagesXml}
   </url>`;
