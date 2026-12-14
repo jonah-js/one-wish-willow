@@ -47,39 +47,22 @@ createServer((req, res) => {
 
   const pathname = url.pathname;
 
-  // 301 Redirect for legacy .html requests for SEO (kein .html)
-  if (pathname.endsWith(".html")) {
-    const cleanPath = pathname === "/index.html" ? "/" : pathname.slice(0, -5);
-    res.writeHead(301, {
-      Location: cleanPath + (url.search || ""),
-      "Cache-Control": "public, max-age=31536000"
-    });
-    res.end();
-    return;
+  // Normalize legacy URLs internally. Keep every indexable page at 200 status
+  // and rely on canonical tags instead of emitting redirect chains.
+  let normalizedPathname = pathname;
+  if (normalizedPathname.endsWith(".html")) {
+    normalizedPathname = normalizedPathname === "/index.html"
+      ? "/"
+      : normalizedPathname.slice(0, -5);
+  } else if (normalizedPathname.length > 1 && normalizedPathname.endsWith("/")) {
+    normalizedPathname = normalizedPathname.slice(0, -1);
+  }
+  if (normalizedPathname === "/imprint") {
+    normalizedPathname = "/impressum";
   }
 
-  // Alias /imprint -> /impressum
-  if (pathname === "/imprint") {
-    res.writeHead(301, {
-      Location: "/impressum" + (url.search || ""),
-      "Cache-Control": "public, max-age=31536000"
-    });
-    res.end();
-    return;
-  }
-
-  // Trailing slash redirect (e.g. /product/ -> /product)
-  if (pathname.length > 1 && pathname.endsWith("/")) {
-    res.writeHead(301, {
-      Location: pathname.slice(0, -1) + (url.search || ""),
-      "Cache-Control": "public, max-age=31536000"
-    });
-    res.end();
-    return;
-  }
-
-  // Dynamic XML Sitemap (Automatically includes all articles from articles.js, host-aware)
-  if (pathname === "/sitemap.xml") {
+  // Dynamic XML Sitemap (Automatically includes all articles from articles.js)
+  if (normalizedPathname === "/sitemap.xml") {
     const xml = generateSitemapXml("https://onewishwillow.com");
     const buffer = Buffer.from(xml, "utf8");
     res.writeHead(200, {
@@ -96,7 +79,7 @@ createServer((req, res) => {
   }
 
   // Pure JavaScript Server-Rendered Views (0 .html files)
-  const staticRenderer = staticRoutes.get(pathname);
+  const staticRenderer = staticRoutes.get(normalizedPathname);
   if (staticRenderer) {
     const html = staticRenderer();
     res.writeHead(200, {
@@ -112,8 +95,8 @@ createServer((req, res) => {
   }
 
   // Dynamic article routes: /stories/:slug
-  if (pathname.startsWith("/stories/")) {
-    const slug = pathname.slice("/stories/".length);
+  if (normalizedPathname.startsWith("/stories/")) {
+    const slug = normalizedPathname.slice("/stories/".length);
     const html = renderArticlePage(slug);
     if (html) {
       res.writeHead(200, {
@@ -130,7 +113,7 @@ createServer((req, res) => {
   }
 
   // Static Assets (CSS, JS, Images, Robots, Sitemap) from public/
-  const rawPath = normalize(resolve(publicDir, `.${pathname}`));
+  const rawPath = normalize(resolve(publicDir, `.${normalizedPathname}`));
   if (rawPath.startsWith(publicDir) && existsSync(rawPath) && statSync(rawPath).isFile()) {
     const ext = extname(rawPath);
     res.writeHead(200, {
