@@ -220,5 +220,49 @@
         <a class="button primary" href="/product">Explore the Prop Set &rarr;</a>
       </div>
     `
+  },
+  {
+    slug: "one-wish-willow-christmas-gift-guide",
+    title: "One Wish Willow Christmas Gift Guide: A Cursed Movie Prop for Horror Fans",
+    metaTitle: "One Wish Willow Christmas Gift Guide for Horror Movie Fans",
+    metaDescription: "Searching for an unusual Christmas gift for a horror fan or film collector? Discover why the One Wish Willow replica is a memorable Obsession movie gift and how to present it.",
+    keywords: "One Wish Willow Christmas gift, horror movie Christmas gift, Obsession movie gift, unique Christmas gift for horror fans, One Wish Willow replica, cursed movie prop gift",
+    readTime: "5 min read",
+    date: "December 2026",
+    datePublished: "2026-12-14T08:00:00+00:00",
+    dateModified: "2026-12-14T08:00:00+00:00",
+    image: "/assets/one-wish-willow-box-hands.jpg",
+    excerpt: "A practical Christmas guide for gifting the One Wish Willow—an unusual screen-inspired collectible for horror fans and Curry Barker's Obsession viewers.",
+    content: `
+      <h2>A Christmas Gift with a Dark Twist</h2>
+      <p>Finding a Christmas gift for someone who already owns the usual horror merchandise can be difficult. A themed film prop is especially memorable when it can connect directly to a movie they enjoyed or a scene they keep discussing. The One Wish Willow replica does that through its distinctive vintage candy packaging and its role in Curry Barker's <em>Obsession</em>.</p>
+
+      <h2>Who Would Enjoy This Gift?</h2>
+      <p>This kind of collectible works best for a horror enthusiast, physical media collector, prop replica fan, or someone who appreciates unusual conversation pieces. It can also suit a film-night host who wants a themed item for photos or display after the movie.</p>
+      <ul class="article-rules-list">
+        <li>Fans of Curry Barker's <em>Obsession</em></li>
+        <li>Collectors of screen-inspired horror props</li>
+        <li>Viewers who enjoy retro candy and packaging designs</li>
+        <li>Friends planning a horror-themed movie night</li>
+      </ul>
+
+      <h2>Present It Like a Movie Artifact</h2>
+      <p>Use the triangular presentation box as the visual centerpiece instead of hiding the prop inside ordinary wrapping paper. A simple card that reads “Choose your wish carefully” can make the gift feel personal without revealing the story's outcome. Keep the presentation away from food and drinks, especially if the box will remain part of the recipient's collection.</p>
+
+      <h2>Why It Works for Christmas</h2>
+      <p>Christmas gifts often need to balance surprise, personality, and a long-lasting value. A One Wish Willow boxed replica offers a distinctive object rather than another disposable novelty. It can sit on a shelf year-round, become part of a horror display, or start a conversation during a holiday movie night.</p>
+
+      <h2>Check the Product Details Before Gifting</h2>
+      <p>Before ordering, confirm the product contents and the delivery estimate for your destination. The set is designed as a collectible display piece with the black two-part willow prop and vintage-style triangular box. You can review the complete presentation and current ordering details on the <a href="/product">One Wish Willow product page</a>.</p>
+
+      <h2>Pair It with a Film-Lover Gift</h2>
+      <p>For a thoughtful Christmas bundle, pair the replica with a warm drink, themed movie-night snacks, or a handwritten screening invitation. If you want to add lore and context before wrapping it, share the <a href="/stories/one-wish-willow-obsession-explained">One Wish Willow explanation</a> or the <a href="/stories/one-wish-willow-horror-movie-night-ideas">movie-night guide</a>.</p>
+
+      <div class="article-cta-box">
+        <h3>Give a Screen-Inspired Christmas Surprise</h3>
+        <p>Explore the One Wish Willow boxed set and its triangular vintage-style presentation box.</p>
+        <a class="button primary" href="/product">View the Christmas Gift Option &rarr;</a>
+      </div>
+    `
   }
 ];

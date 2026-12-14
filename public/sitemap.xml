@@ -106,4 +106,14 @@
       <image:title>One Wish Willow Movie Night: A Simple Horror-Themed Setup</image:title>
     </image:image>
   </url>
+  <url>
+    <loc>https://onewishwillow.com/stories/one-wish-willow-christmas-gift-guide</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://onewishwillow.com/assets/one-wish-willow-box-hands.jpg</image:loc>
+      <image:title>One Wish Willow Christmas Gift Guide: A Cursed Movie Prop for Horror Fans</image:title>
+    </image:image>
+  </url>
 </urlset>
