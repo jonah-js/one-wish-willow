@@ -7,7 +7,7 @@ export function renderArticlePage(slug) {
 
   const otherArticles = articles.filter(a => a.slug !== slug);
 
-  const articleUrl = `https://onewishwillow.com/stories/${article.slug}`;
+  const articleUrl = `https://obsessioncandy.com/stories/${article.slug}`;
   const structuredData = {
     "@context": "https://schema.org",
     "@graph": [
@@ -15,7 +15,7 @@ export function renderArticlePage(slug) {
         "@type": "Article",
         "headline": article.title,
         "description": article.metaDescription,
-        "image": [`https://onewishwillow.com${article.image}`],
+        "image": [`https://obsessioncandy.com${article.image}`],
         "datePublished": article.datePublished,
         "dateModified": article.dateModified,
         "inLanguage": "en",
@@ -29,7 +29,7 @@ export function renderArticlePage(slug) {
           "name": "One Wish Willow",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://onewishwillow.com/assets/favicon-512x512.png"
+            "url": "https://obsessioncandy.com/assets/favicon-512x512.png"
           }
         },
         "mainEntityOfPage": {
@@ -40,8 +40,8 @@ export function renderArticlePage(slug) {
       {
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://onewishwillow.com/" },
-          { "@type": "ListItem", "position": 2, "name": "Stories", "item": "https://onewishwillow.com/stories" },
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://obsessioncandy.com/" },
+          { "@type": "ListItem", "position": 2, "name": "Stories", "item": "https://obsessioncandy.com/stories" },
           { "@type": "ListItem", "position": 3, "name": article.title, "item": articleUrl }
         ]
       }
@@ -112,8 +112,8 @@ export function renderArticlePage(slug) {
     title: article.metaTitle,
     description: article.metaDescription,
     keywords: article.keywords,
-    canonical: `https://onewishwillow.com/stories/${article.slug}`,
-    image: article.image.startsWith("http") ? article.image : `https://onewishwillow.com${article.image}`,
+    canonical: `https://obsessioncandy.com/stories/${article.slug}`,
+    image: article.image.startsWith("http") ? article.image : `https://obsessioncandy.com${article.image}`,
     imageAlt: article.title,
     openGraphType: "article",
     author: "One Wish Willow Editorial Team",

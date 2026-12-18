@@ -12,11 +12,11 @@ export function renderProductPage() {
       "TABI Cat Curiosities One Wish Willow"
     ],
     "image": [
-      "https://onewishwillow.com/assets/one-wish-willow-box-hands.jpg",
-      "https://onewishwillow.com/assets/inde-navarrette-obsession-chocolate.jpg",
-      "https://onewishwillow.com/assets/product-cinematic.png",
-      "https://onewishwillow.com/assets/product-lifestyle.png",
-      "https://onewishwillow.com/assets/product-pack.png"
+      "https://obsessioncandy.com/assets/one-wish-willow-box-hands.jpg",
+      "https://obsessioncandy.com/assets/inde-navarrette-obsession-chocolate.jpg",
+      "https://obsessioncandy.com/assets/product-cinematic.png",
+      "https://obsessioncandy.com/assets/product-lifestyle.png",
+      "https://obsessioncandy.com/assets/product-pack.png"
     ],
     "description": "The authentic One Wish Willow chocolate bar and screen-accurate replica prop featured in Curry Barker's horror hit 'Obsession' ('A sweet treat for your wish - You only get one wish!'). Complete boxed set with reconnectable wish stick and vintage packaging by TABI Cat Curiosities.",
     "brand": {
@@ -37,7 +37,7 @@ export function renderProductPage() {
     },
     "offers": {
       "@type": "Offer",
-      "url": "https://onewishwillow.com/product",
+      "url": "https://obsessioncandy.com/product",
       "priceCurrency": "USD",
       "price": "26.00",
       "priceValidUntil": "2027-12-31",
@@ -146,8 +146,8 @@ export function renderProductPage() {
     title: "One Wish Willow Prop Set ($26) | Obsession Movie Replica",
     description: "Order the authentic One Wish Willow chocolate prop from Curry Barker's film 'Obsession'. Includes reconnectable wish stick & vintage box. Ships worldwide.",
     keywords: "Obsession movie chocolate, One Wish Willow Curry Barker, Make a Wish Chocolate, Inde Navarrette Nikki prop, TABI Cat Curiosities, You only get one wish, horror movie prop replica",
-    canonical: "https://onewishwillow.com/product",
-    image: "https://onewishwillow.com/assets/one-wish-willow-box-hands.jpg",
+    canonical: "https://obsessioncandy.com/product",
+    image: "https://obsessioncandy.com/assets/one-wish-willow-box-hands.jpg",
     imageAlt: "One Wish Willow Screen-Accurate Prop Set from Curry Barker's Obsession",
     openGraphType: "product",
     structuredData,

@@ -6,7 +6,7 @@ export function renderHomePage() {
     "@graph": [
       {
         "@type": "Product",
-        "@id": "https://onewishwillow.com/#product",
+        "@id": "https://obsessioncandy.com/#product",
         "name": "One Wish Willow – Chocolate & Prop from Curry Barker's Film 'Obsession'",
         "alternateName": [
           "Make a Wish Chocolate",
@@ -17,11 +17,11 @@ export function renderHomePage() {
         ],
         "description": "The authentic One Wish Willow chocolate bar and screen-accurate replica prop featured in Curry Barker's horror thriller 'Obsession', starring Inde Navarrette as Nikki ('A sweet treat for your wish - You only get one wish!'). Complete boxed set with reconnectable wish stick and vintage packaging.",
         "image": [
-          "https://onewishwillow.com/assets/one-wish-willow-box-hands.jpg",
-          "https://onewishwillow.com/assets/inde-navarrette-obsession-chocolate.jpg",
-          "https://onewishwillow.com/assets/product-cinematic.png",
-          "https://onewishwillow.com/assets/product-lifestyle.png",
-          "https://onewishwillow.com/assets/product-pack.png"
+          "https://obsessioncandy.com/assets/one-wish-willow-box-hands.jpg",
+          "https://obsessioncandy.com/assets/inde-navarrette-obsession-chocolate.jpg",
+          "https://obsessioncandy.com/assets/product-cinematic.png",
+          "https://obsessioncandy.com/assets/product-lifestyle.png",
+          "https://obsessioncandy.com/assets/product-pack.png"
         ],
         "brand": {
           "@type": "Brand",
@@ -48,7 +48,7 @@ export function renderHomePage() {
         },
         "offers": {
           "@type": "Offer",
-          "url": "https://onewishwillow.com/product",
+          "url": "https://obsessioncandy.com/product",
           "priceCurrency": "USD",
           "price": "26.00",
           "priceValidUntil": "2027-12-31",
@@ -62,32 +62,32 @@ export function renderHomePage() {
       },
       {
         "@type": "WebSite",
-        "@id": "https://onewishwillow.com/#website",
-        "url": "https://onewishwillow.com/",
+        "@id": "https://obsessioncandy.com/#website",
+        "url": "https://obsessioncandy.com/",
         "name": "One Wish Willow – The Official Chocolate Prop from the Film Obsession",
         "description": "The official 'Make a Wish' chocolate bar and replica prop from Curry Barker's film Obsession."
       },
       {
         "@type": "BreadcrumbList",
-        "@id": "https://onewishwillow.com/#breadcrumb",
+        "@id": "https://obsessioncandy.com/#breadcrumb",
         "itemListElement": [
           {
             "@type": "ListItem",
             "position": 1,
             "name": "Home",
-            "item": "https://onewishwillow.com/"
+            "item": "https://obsessioncandy.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "Film Obsession Chocolate Prop",
-            "item": "https://onewishwillow.com/product"
+            "item": "https://obsessioncandy.com/product"
           }
         ]
       },
       {
         "@type": "FAQPage",
-        "@id": "https://onewishwillow.com/#faq",
+        "@id": "https://obsessioncandy.com/#faq",
         "mainEntity": [
           {
             "@type": "Question",
@@ -458,8 +458,8 @@ export function renderHomePage() {
     title: "One Wish Willow™ – Official Prop | Curry Barker's Film 'Obsession'",
     description: "The screen-accurate One Wish Willow prop from Curry Barker's film 'Obsession' starring Inde Navarrette. Boxed replica set with wish stick. Ships worldwide.",
     keywords: "Obsession movie, Curry Barker Obsession, One Wish Willow, Inde Navarrette Nikki, TABI Cat Curiosities, Obsession chocolate prop, Make a Wish chocolate bar, sweet treat for your wish, horror film replica",
-    canonical: "https://onewishwillow.com/",
-    image: "https://onewishwillow.com/assets/one-wish-willow-box-hands.jpg",
+    canonical: "https://obsessioncandy.com/",
+    image: "https://obsessioncandy.com/assets/one-wish-willow-box-hands.jpg",
     imageAlt: "One Wish Willow vintage prop packaging held in hands - Official prop from Curry Barker's Obsession",
     structuredData,
     body
