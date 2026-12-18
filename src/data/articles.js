@@ -226,6 +226,7 @@
     title: "One Wish Willow Christmas Gift Guide: A Cursed Movie Prop for Horror Fans",
     metaTitle: "One Wish Willow Christmas Gift Guide for Horror Movie Fans",
     metaDescription: "Searching for an unusual Christmas gift for a horror fan or film collector? Discover why the One Wish Willow replica is a memorable Obsession movie gift and how to present it.",
+    section: "Christmas Gift Guides",
     keywords: "One Wish Willow Christmas gift, horror movie Christmas gift, Obsession movie gift, unique Christmas gift for horror fans, One Wish Willow replica, cursed movie prop gift",
     readTime: "5 min read",
     date: "December 2026",
@@ -262,6 +263,47 @@
         <h3>Give a Screen-Inspired Christmas Surprise</h3>
         <p>Explore the One Wish Willow boxed set and its triangular vintage-style presentation box.</p>
         <a class="button primary" href="/product">View the Christmas Gift Option &rarr;</a>
+      </div>
+    `
+  },
+  {
+    slug: "horror-christmas-gifts-under-30",
+    title: "Horror Christmas Gifts Under $30: A Screen-Inspired Collectible Idea",
+    metaTitle: "Horror Christmas Gifts Under $30 | One Wish Willow",
+    metaDescription: "Looking for a Christmas gift under $30 for a horror fan? See what makes the $26 One Wish Willow replica a distinctive film-inspired collectible, plus what to check before ordering.",
+    keywords: "horror Christmas gifts under 30, horror gifts under $30, affordable horror movie gifts, Christmas gift for horror fan, Obsession movie collectible, One Wish Willow gift",
+    section: "Christmas Gift Guides",
+    readTime: "4 min read",
+    date: "December 2026",
+    datePublished: "2026-12-18T08:00:00+00:00",
+    dateModified: "2026-12-18T08:00:00+00:00",
+    image: "/assets/product-pack.png",
+    excerpt: "A budget-minded holiday gift idea for horror fans, with a clear look at the item price, what is included, and the details to confirm at checkout.",
+    content: `
+      <h2>Start with the Recipient, Not the Trend</h2>
+      <p>A useful gift for a horror fan is usually tied to a film, prop style, or collection they already enjoy. If they have seen Curry Barker's <em>Obsession</em> or collect unusual movie-inspired objects, the One Wish Willow replica offers a more specific choice than generic horror décor.</p>
+
+      <h2>A Distinctive Collectible at a $26 Item Price</h2>
+      <p>The One Wish Willow boxed set is listed at $26 before any shipping, taxes, or other charges shown during checkout. Its appeal is the recognizable combination of a black two-piece wish stick and triangular, vintage-style packaging. Check the <a href="/product">product page and Stripe checkout</a> for the current total and delivery options before placing an order.</p>
+
+      <h2>What Makes It Giftable?</h2>
+      <ul class="article-rules-list">
+        <li>It is tied to a specific horror-film story rather than a generic theme.</li>
+        <li>The presentation box is designed to be displayed as part of a collection.</li>
+        <li>The compact prop can become a conversation piece for a movie shelf or film night.</li>
+        <li>The $26 listed item price leaves some room under a $30 item budget, but shipping and taxes may change the final amount.</li>
+      </ul>
+
+      <h2>Order Timing Matters at Christmas</h2>
+      <p>Holiday delivery dates depend on destination, carrier schedules, and current fulfillment capacity. Do not rely on a general gift guide for a delivery promise: check the latest estimate shown for your address before ordering. If the parcel may arrive after the celebration, a printed note or a movie-night invitation can make the gift feel intentional while it is on the way.</p>
+
+      <h2>Make the Gift Feel Personal</h2>
+      <p>Pair the collectible with a handwritten screening invitation or a small snack chosen for the recipient. Add a note explaining why you chose the prop, or link them to the <a href="/stories/one-wish-willow-christmas-gift-guide">Christmas gift guide</a> for ideas on presenting it. Keep the collectible and packaging away from food, moisture, and direct sunlight.</p>
+
+      <div class="article-cta-box">
+        <h3>Check the Current Product and Delivery Details</h3>
+        <p>Review the boxed set, current item price, and destination-specific delivery information before ordering.</p>
+        <a class="button primary" href="/product">View the One Wish Willow Set &rarr;</a>
       </div>
     `
   }

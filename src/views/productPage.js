@@ -35,29 +35,6 @@ export function renderProductPage() {
         "name": "Inde Navarrette"
       }
     },
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": "4.9",
-      "reviewCount": "184",
-      "bestRating": "5",
-      "worstRating": "1"
-    },
-    "review": [
-      {
-        "@type": "Review",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5",
-          "bestRating": "5"
-        },
-        "author": {
-          "@type": "Person",
-          "name": "Verified Collector"
-        },
-        "datePublished": "2026-09-18",
-        "reviewBody": "Stunning quality. The triangular vintage box looks straight out of the film, and the wish stick splits and reconnects perfectly."
-      }
-    ],
     "offers": {
       "@type": "Offer",
       "url": "https://onewishwillow.com/product",
@@ -172,6 +149,7 @@ export function renderProductPage() {
     canonical: "https://onewishwillow.com/product",
     image: "https://onewishwillow.com/assets/one-wish-willow-box-hands.jpg",
     imageAlt: "One Wish Willow Screen-Accurate Prop Set from Curry Barker's Obsession",
+    openGraphType: "product",
     structuredData,
     body
   });

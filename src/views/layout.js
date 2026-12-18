@@ -8,6 +8,9 @@ export function renderLayout({
   image,
   imageAlt,
   openGraphType = "website",
+  author,
+  publishedTime,
+  modifiedTime,
   noIndex = false,
   isStatusPage = false
 }) {
@@ -101,6 +104,7 @@ export function renderLayout({
     <title>${title}</title>
     <meta name="description" content="${description}">
     ${keywords ? `<meta name="keywords" content="${keywords}">` : ""}
+    ${author ? `<meta name="author" content="${author}">` : ""}
     ${robotsTag}
     ${canonicalTag}
 
@@ -116,18 +120,22 @@ export function renderLayout({
 
     <!-- Open Graph for Rich Social & Search Snippets -->
     <meta property="og:type" content="${openGraphType}">
+    <meta property="og:locale" content="en_US">
     <meta property="og:site_name" content="One Wish Willow | Obsession Prop Replica Shop">
     <meta property="og:title" content="${title}">
     <meta property="og:description" content="${description}">
     <meta property="og:url" content="${canonical || "https://onewishwillow.com/"}">
     <meta property="og:image" content="${ogImg}">
     <meta property="og:image:alt" content="${ogAlt}">
+    ${publishedTime ? `<meta property="article:published_time" content="${publishedTime}">` : ""}
+    ${modifiedTime ? `<meta property="article:modified_time" content="${modifiedTime}">` : ""}
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="${title}">
     <meta name="twitter:description" content="${description}">
     <meta name="twitter:image" content="${ogImg}">
+    <meta name="twitter:image:alt" content="${ogAlt}">
 
     <!-- Structured Data for Google SEO Rich Results -->
     ${jsonLdTag}

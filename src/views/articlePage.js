@@ -7,32 +7,45 @@ export function renderArticlePage(slug) {
 
   const otherArticles = articles.filter(a => a.slug !== slug);
 
+  const articleUrl = `https://onewishwillow.com/stories/${article.slug}`;
   const structuredData = {
     "@context": "https://schema.org",
-    "@type": "Article",
-    "headline": article.title,
-    "description": article.metaDescription,
-    "image": [
-      `https://onewishwillow.com${article.image}`
-    ],
-    "datePublished": article.datePublished,
-    "dateModified": article.dateModified,
-    "author": {
-      "@type": "Organization",
-      "name": "One Wish Willow Editorial Team"
-    },
-    "publisher": {
-      "@type": "Organization",
-      "name": "One Wish Willow",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://onewishwillow.com/assets/inde-navarrette-obsession-chocolate.jpg"
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": article.title,
+        "description": article.metaDescription,
+        "image": [`https://onewishwillow.com${article.image}`],
+        "datePublished": article.datePublished,
+        "dateModified": article.dateModified,
+        "inLanguage": "en",
+        "articleSection": article.section || "Film and Collecting",
+        "author": {
+          "@type": "Organization",
+          "name": "One Wish Willow Editorial Team"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "One Wish Willow",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://onewishwillow.com/assets/favicon-512x512.png"
+          }
+        },
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": articleUrl
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://onewishwillow.com/" },
+          { "@type": "ListItem", "position": 2, "name": "Stories", "item": "https://onewishwillow.com/stories" },
+          { "@type": "ListItem", "position": 3, "name": article.title, "item": articleUrl }
+        ]
       }
-    },
-    "mainEntityOfPage": {
-      "@type": "WebPage",
-      "@id": `https://onewishwillow.com/stories/${article.slug}`
-    }
+    ]
   };
 
   const relatedHtml = otherArticles.map(rel => `
@@ -103,6 +116,9 @@ export function renderArticlePage(slug) {
     image: article.image.startsWith("http") ? article.image : `https://onewishwillow.com${article.image}`,
     imageAlt: article.title,
     openGraphType: "article",
+    author: "One Wish Willow Editorial Team",
+    publishedTime: article.datePublished,
+    modifiedTime: article.dateModified,
     structuredData,
     body
   });

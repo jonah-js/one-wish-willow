@@ -116,4 +116,14 @@
       <image:title>One Wish Willow Christmas Gift Guide: A Cursed Movie Prop for Horror Fans</image:title>
     </image:image>
   </url>
+  <url>
+    <loc>https://onewishwillow.com/stories/horror-christmas-gifts-under-30</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://onewishwillow.com/assets/product-pack.png</image:loc>
+      <image:title>Horror Christmas Gifts Under $30: A Screen-Inspired Collectible Idea</image:title>
+    </image:image>
+  </url>
 </urlset>

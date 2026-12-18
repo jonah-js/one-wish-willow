@@ -46,29 +46,6 @@ export function renderHomePage() {
           ],
           "description": "Curry Barker's psychological horror film Obsession, centered on the cursed wish-granting artifact produced by TABI Cat Curiosities."
         },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "184",
-          "bestRating": "5",
-          "worstRating": "1"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "reviewRating": {
-              "@type": "Rating",
-              "ratingValue": "5",
-              "bestRating": "5"
-            },
-            "author": {
-              "@type": "Person",
-              "name": "Cinema Prop Collector"
-            },
-            "datePublished": "2026-09-15",
-            "reviewBody": "Identical to the prop held by Inde Navarrette in Obsession. The reconnectable willow stick and triangular vintage packaging are 100% screen-accurate."
-          }
-        ],
         "offers": {
           "@type": "Offer",
           "url": "https://onewishwillow.com/product",
