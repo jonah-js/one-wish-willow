@@ -63,7 +63,7 @@ createServer((req, res) => {
 
   // Dynamic XML Sitemap (Automatically includes all articles from articles.js)
   if (normalizedPathname === "/sitemap.xml") {
-    const xml = generateSitemapXml("https://obsessioncandy.com");
+    const xml = generateSitemapXml("https://www.obsessioncandy.com");
     const buffer = Buffer.from(xml, "utf8");
     res.writeHead(200, {
       "Content-Type": "application/xml; charset=utf-8",

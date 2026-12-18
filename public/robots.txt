@@ -3,4 +3,4 @@ Allow: /
 Disallow: /success
 Disallow: /cancel
 
-Sitemap: https://obsessioncandy.com/sitemap.xml
+Sitemap: https://www.obsessioncandy.com/sitemap.xml

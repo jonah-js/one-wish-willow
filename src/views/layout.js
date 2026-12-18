@@ -93,7 +93,7 @@ export function renderLayout({
 
   const bodyClass = isStatusPage ? 'class="center-page"' : "";
 
-  const ogImg = image || "https://obsessioncandy.com/assets/one-wish-willow-box-hands.jpg";
+  const ogImg = image || "https://www.obsessioncandy.com/assets/one-wish-willow-box-hands.jpg";
   const ogAlt = imageAlt || "One Wish Willow Prop Set from Curry Barker's Obsession";
 
   return `<!doctype html>
@@ -124,7 +124,7 @@ export function renderLayout({
     <meta property="og:site_name" content="One Wish Willow | Obsession Prop Replica Shop">
     <meta property="og:title" content="${title}">
     <meta property="og:description" content="${description}">
-    <meta property="og:url" content="${canonical || "https://obsessioncandy.com/"}">
+    <meta property="og:url" content="${canonical || "https://www.obsessioncandy.com/"}">
     <meta property="og:image" content="${ogImg}">
     <meta property="og:image:alt" content="${ogAlt}">
     ${publishedTime ? `<meta property="article:published_time" content="${publishedTime}">` : ""}

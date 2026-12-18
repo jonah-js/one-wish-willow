@@ -7,7 +7,7 @@ export function renderStoriesHub() {
     "@type": "CollectionPage",
     "name": "Film Lore & Stories | One Wish Willow from Curry Barker's 'Obsession'",
     "description": "Behind-the-scenes articles, lore analysis, and collector guides for the One Wish Willow chocolate prop from the movie Obsession.",
-    "url": "https://obsessioncandy.com/stories"
+    "url": "https://www.obsessioncandy.com/stories"
   };
 
   const articleCards = articles.map(art => `
@@ -64,7 +64,7 @@ export function renderStoriesHub() {
     title: "Film Lore & Stories | One Wish Willow in Curry Barker's 'Obsession'",
     description: "Read behind-the-scenes stories, lore breakdowns, and collector guides for the One Wish Willow chocolate bar and cursed prop from the movie 'Obsession'.",
     keywords: "Obsession movie lore, One Wish Willow explained, Curry Barker Obsession articles, Inde Navarrette Nikki, TABI Cat Curiosities",
-    canonical: "https://obsessioncandy.com/stories",
+    canonical: "https://www.obsessioncandy.com/stories",
     structuredData,
     body
   });

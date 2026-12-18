@@ -6,7 +6,7 @@ export function renderImpressumPage() {
     "@type": "WebPage",
     "name": "Impressum & Legal Notice | One Wish Willow",
     "description": "Legal disclosure and contact information for One Wish Willow.",
-    "url": "https://obsessioncandy.com/impressum"
+    "url": "https://www.obsessioncandy.com/impressum"
   };
 
   const body = `
@@ -31,7 +31,7 @@ export function renderImpressumPage() {
             <strong>One Wish Willow Shop</strong><br>
             c/o Prop &amp; Cinema Collectibles<br>
             E-Mail: <a href="mailto:support@onewishwillow.com">support@onewishwillow.com</a><br>
-            Website: <a href="https://obsessioncandy.com">https://obsessioncandy.com</a>
+            Website: <a href="https://www.obsessioncandy.com">https://www.obsessioncandy.com</a>
           </p>
 
           <h2>Vertretungsberechtigt &amp; Verantwortlich für den Inhalt</h2>
@@ -79,7 +79,7 @@ export function renderImpressumPage() {
   return renderLayout({
     title: "Impressum / Legal Notice | One Wish Willow",
     description: "Impressum und rechtliche Anbieterkennzeichnung für One Wish Willow gemäß § 5 DDG.",
-    canonical: "https://obsessioncandy.com/impressum",
+    canonical: "https://www.obsessioncandy.com/impressum",
     noIndex: false,
     structuredData,
     body

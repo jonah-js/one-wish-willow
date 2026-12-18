@@ -10,7 +10,7 @@ function escapeXml(unsafe) {
     .replace(/'/g, "&apos;");
 }
 
-export function generateSitemapXml(baseUrl = "https://obsessioncandy.com") {
+export function generateSitemapXml(baseUrl = "https://www.obsessioncandy.com") {
   const staticPages = [
     {
       loc: `${baseUrl}/`,
