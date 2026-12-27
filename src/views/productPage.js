@@ -29,14 +29,6 @@ export function renderProductPage() {
       "@type": "Brand",
       "name": "One Wish Willow"
     },
-    "isRelatedTo": {
-      "@type": "Movie",
-      "name": "Obsession",
-      "director": {
-        "@type": "Person",
-        "name": "Curry Barker"
-      }
-    },
     "offers": {
       "@type": "Offer",
       "url": "https://www.obsessioncandy.com/product",

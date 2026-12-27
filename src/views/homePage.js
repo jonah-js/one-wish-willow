@@ -32,25 +32,6 @@ export function renderHomePage() {
           "@type": "Brand",
           "name": "One Wish Willow"
         },
-        "isRelatedTo": {
-          "@type": "Movie",
-          "name": "Obsession",
-          "director": {
-            "@type": "Person",
-            "name": "Curry Barker"
-          },
-          "actor": [
-            {
-              "@type": "Person",
-              "name": "Inde Navarrette"
-            },
-            {
-              "@type": "Person",
-              "name": "Michael Johnston"
-            }
-          ],
-          "description": "The fictional wish-granting willow prop appears in Curry Barker's 2026 horror film Obsession."
-        },
         "offers": {
           "@type": "Offer",
           "url": "https://www.obsessioncandy.com/product",
