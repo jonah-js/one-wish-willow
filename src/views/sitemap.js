@@ -19,13 +19,13 @@ export function generateSitemapXml(baseUrl = "https://www.obsessioncandy.com") {
       images: [
         {
           loc: `${baseUrl}/assets/one-wish-willow-box-hands.jpg`,
-          title: "One Wish Willow Vintage Packaging Held in Hands - Official Prop from the Movie Obsession",
-          caption: "Screen-accurate One Wish Willow prop box as featured in Curry Barker's psychological thriller Obsession"
+          title: "One Wish Willow Prop Replica Presentation Box Inspired by Obsession (2026)",
+          caption: "Collectible replica prop set inspired by the One Wish Willow artifact in Curry Barker's horror film Obsession"
         },
         {
           loc: `${baseUrl}/assets/inde-navarrette-obsession-chocolate.jpg`,
-          title: "Inde Navarrette holding the One Wish Willow Chocolate Bar in Curry Barker's film Obsession",
-          caption: "The official screen-accurate One Wish Willow chocolate prop from the movie Obsession"
+          title: "One Wish Willow collectible prop replica inspired by Obsession",
+          caption: "Movie-inspired prop replica and presentation box; not edible chocolate"
         }
       ]
     },
@@ -36,11 +36,11 @@ export function generateSitemapXml(baseUrl = "https://www.obsessioncandy.com") {
       images: [
         {
           loc: `${baseUrl}/assets/product-cinematic.png`,
-          title: "One Wish Willow Screen-Accurate Prop Set with Vintage Triangular Packaging"
+          title: "One Wish Willow Collectible Replica Prop Set with Triangular Presentation Box"
         },
         {
           loc: `${baseUrl}/assets/inde-navarrette-obsession-chocolate.jpg`,
-          title: "Inde Navarrette as Nikki in Obsession"
+          title: "Film scene featuring the One Wish Willow prop in Obsession"
         }
       ]
     },

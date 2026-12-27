@@ -49,7 +49,7 @@ export function renderStoriesHub() {
         <div class="cta-panel reveal">
           <p class="eyebrow">Experience the Prop Firsthand</p>
           <h2>Bring the Legend to Your Shelf.</h2>
-          <p class="section-lead">Official screen-accurate One Wish Willow boxed set · Worldwide shipping via Stripe</p>
+          <p class="section-lead">Collectible One Wish Willow replica prop · Secure Stripe checkout</p>
           <div class="cta-price" data-price-main>$26</div>
           <div class="hero-actions">
             <a class="button primary" href="/product">Order the Boxed Set</a>

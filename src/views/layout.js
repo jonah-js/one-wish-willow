@@ -1,3 +1,5 @@
+import { shopConfig } from "../../public/scripts/config.js";
+
 export function renderLayout({
   title,
   description,
@@ -14,6 +16,12 @@ export function renderLayout({
   noIndex = false,
   isStatusPage = false
 }) {
+  const priceText = new Intl.NumberFormat("en-US", {
+    style: "currency",
+    currency: "USD",
+    maximumFractionDigits: 2
+  }).format(shopConfig.priceUsd);
+
   const robotsTag = noIndex
     ? '<meta name="robots" content="noindex, follow">'
     : '<meta name="robots" content="index, follow, max-image-preview:large">';
@@ -31,21 +39,15 @@ export function renderLayout({
     : `
     <div class="store-announcement-bar" aria-label="Store Announcement">
       <div class="announcement-content">
-        <span>✦ OFFICIAL FILM PROP STORE</span>
+        <span>✦ COLLECTIBLE PROP REPLICA</span>
         <span class="announcement-sep">·</span>
         <span>CURRY BARKER'S OBSESSION</span>
         <span class="announcement-sep">·</span>
-        <span>WORLDWIDE TRACKED SHIPPING</span>
+        <span>SHIPPING OPTIONS AT CHECKOUT</span>
         <span class="announcement-sep">·</span>
         <span>STRIPE SECURE</span>
       </div>
     </div>
-
-    <aside class="discount-banner" id="discountBanner" hidden aria-label="Limited time offer">
-      <span class="discount-badge">15% off</span>
-      <span class="discount-copy">Your wish price ends in</span>
-      <span class="discount-timer" id="discountTimer">60:00</span>
-    </aside>
 
     <header class="site-header" id="siteHeader">
       <a class="brand" href="/" aria-label="One Wish Willow Home">
@@ -61,13 +63,13 @@ export function renderLayout({
       <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="mobileNav" aria-label="Open menu">
         <span></span><span></span><span></span>
       </button>
-      <a class="nav-cta" href="/product" data-buy-link>Order Prop ($26)</a>
+      <a class="nav-cta" href="/product" data-buy-link>View Product (${priceText})</a>
       <nav class="mobile-nav" id="mobileNav" aria-label="Mobile Navigation">
         <a href="/product">Shop Prop</a>
         <a href="/#how-it-works">The Ritual</a>
         <a href="/#gallery">Gallery</a>
         <a href="/#faq">FAQ</a>
-        <a class="button primary mobile-cta" href="/product" data-buy-link style="margin-top: 14px;">Order Prop ($26)</a>
+        <a class="button primary mobile-cta" href="/product" data-buy-link style="margin-top: 14px;">View Product (${priceText})</a>
       </nav>
     </header>
   `;
@@ -79,7 +81,7 @@ export function renderLayout({
       <div class="footer-wrap">
         <div class="footer-brand">
           <strong>One Wish Willow</strong>
-          <p>The Official Chocolate Prop from Curry Barker's Film <em>Obsession</em> · Produced by TABI Cat Curiosities</p>
+          <p>Collectible prop replica inspired by the fictional One Wish Willow artifact in Curry Barker's film <em>Obsession</em> (2026).</p>
         </div>
         <div class="footer-links">
           <a href="/product">Product</a>

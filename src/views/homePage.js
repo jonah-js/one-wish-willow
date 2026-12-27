@@ -1,31 +1,36 @@
 import { renderLayout } from "./layout.js";
+import { shopConfig } from "../../public/scripts/config.js";
 
 export function renderHomePage() {
+  const priceText = new Intl.NumberFormat("en-US", {
+    style: "currency",
+    currency: "USD",
+    maximumFractionDigits: 2
+  }).format(shopConfig.priceUsd);
+
   const structuredData = {
     "@context": "https://schema.org",
     "@graph": [
       {
         "@type": "Product",
         "@id": "https://www.obsessioncandy.com/#product",
-        "name": "One Wish Willow – Chocolate & Prop from Curry Barker's Film 'Obsession'",
+        "name": "One Wish Willow Replica Prop Set from Obsession (2026)",
         "alternateName": [
-          "Make a Wish Chocolate",
-          "Obsession Movie Chocolate",
-          "One Wish Willow Chocolate Bar",
-          "A Sweet Treat For Your Wish",
-          "TABI Cat Curiosities One Wish Willow"
+          "One Wish Willow prop replica",
+          "Obsession movie prop replica"
         ],
-        "description": "The authentic One Wish Willow chocolate bar and screen-accurate replica prop featured in Curry Barker's horror thriller 'Obsession', starring Inde Navarrette as Nikki ('A sweet treat for your wish - You only get one wish!'). Complete boxed set with reconnectable wish stick and vintage packaging.",
+        "description": "A collectible replica of the black two-piece One Wish Willow prop and triangular presentation box shown in Curry Barker's 2026 horror film Obsession. This is a display prop, not edible chocolate.",
+        "category": "Collectible movie prop replica",
+        "sku": "OWW-REPLICA-001",
         "image": [
           "https://www.obsessioncandy.com/assets/one-wish-willow-box-hands.jpg",
-          "https://www.obsessioncandy.com/assets/inde-navarrette-obsession-chocolate.jpg",
           "https://www.obsessioncandy.com/assets/product-cinematic.png",
           "https://www.obsessioncandy.com/assets/product-lifestyle.png",
           "https://www.obsessioncandy.com/assets/product-pack.png"
         ],
         "brand": {
           "@type": "Brand",
-          "name": "TABI Cat Curiosities / One Wish Willow"
+          "name": "One Wish Willow"
         },
         "isRelatedTo": {
           "@type": "Movie",
@@ -44,19 +49,18 @@ export function renderHomePage() {
               "name": "Michael Johnston"
             }
           ],
-          "description": "Curry Barker's psychological horror film Obsession, centered on the cursed wish-granting artifact produced by TABI Cat Curiosities."
+          "description": "The fictional wish-granting willow prop appears in Curry Barker's 2026 horror film Obsession."
         },
         "offers": {
           "@type": "Offer",
           "url": "https://www.obsessioncandy.com/product",
           "priceCurrency": "USD",
-          "price": "26.00",
-          "priceValidUntil": "2027-12-31",
+          "price": shopConfig.priceUsd.toFixed(2),
           "availability": "https://schema.org/InStock",
           "itemCondition": "https://schema.org/NewCondition",
           "seller": {
             "@type": "Organization",
-            "name": "One Wish Willow"
+            "name": "Cograd Colorgrading LLC"
           }
         }
       },
@@ -64,8 +68,8 @@ export function renderHomePage() {
         "@type": "WebSite",
         "@id": "https://www.obsessioncandy.com/#website",
         "url": "https://www.obsessioncandy.com/",
-        "name": "One Wish Willow – The Official Chocolate Prop from the Film Obsession",
-        "description": "The official 'Make a Wish' chocolate bar and replica prop from Curry Barker's film Obsession."
+        "name": "One Wish Willow movie-inspired replica prop shop",
+        "description": "A collectible replica of the One Wish Willow prop shown in Curry Barker's 2026 horror film Obsession."
       },
       {
         "@type": "BreadcrumbList",
@@ -80,7 +84,7 @@ export function renderHomePage() {
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "Film Obsession Chocolate Prop",
+            "name": "One Wish Willow Replica Prop",
             "item": "https://www.obsessioncandy.com/product"
           }
         ]
@@ -91,10 +95,10 @@ export function renderHomePage() {
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Is this the chocolate from the film Obsession?",
+            "name": "Is this edible chocolate from the film Obsession?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes! This exact One Wish Willow chocolate bar ('A sweet treat for your wish – You only get one wish!') is the iconic chocolate prop featured in Curry Barker's horror thriller Obsession, starring Inde Navarrette as Nikki."
+              "text": "No. This listing is for a collectible replica of the black two-piece One Wish Willow prop and presentation box shown in Curry Barker's 2026 horror film Obsession. It is a display prop, not edible chocolate."
             }
           },
           {
@@ -102,7 +106,7 @@ export function renderHomePage() {
             "name": "What is TABI Cat Curiosities in the movie Obsession?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "TABI Cat Curiosities is the fictional occult novelty company in Obsession that manufactures the One Wish Willow. The name is a nod to director Curry Barker's comedy-horror channel That's a Bad Idea (TABI)."
+              "text": "TABI Cat Curiosities is the fictional novelty-company branding associated with the One Wish Willow prop in Curry Barker's 2026 film Obsession."
             }
           },
           {
@@ -120,19 +124,19 @@ export function renderHomePage() {
 
   const body = `
     <main id="top">
-      <!-- TOP SHOP HERO: E-Commerce Product Showcase with Screen-Accurate Prop Held in Hands -->
+      <!-- Product showcase: collectible replica prop inspired by Obsession -->
       <section class="shop-hero reveal" data-reveal="hero" aria-label="One Wish Willow Prop Shop">
         <div class="shop-hero-grid">
           <!-- Left Column: Product Showcase with user's uploaded hands-holding-box image at the very top -->
           <div class="shop-hero-media">
             <div class="shop-badge-pill">
               <span class="pulse-dot"></span>
-              <span>Screen-Accurate Prop · As Seen in <strong>Obsession</strong></span>
+              <span>Collectible replica prop · Inspired by <strong>Obsession</strong></span>
             </div>
             <div class="shop-main-frame">
-              <img id="heroProductImage" 
+              <img id="heroProductImage"
                    src="/assets/one-wish-willow-box-hands.jpg" 
-                   alt="One Wish Willow vintage packaging held in hands from Curry Barker's film Obsession"
+                   alt="One Wish Willow replica prop packaging and two-piece stick inspired by Obsession"
                    fetchpriority="high"
                    loading="eager"
                    width="1280"
@@ -146,7 +150,7 @@ export function renderHomePage() {
               <button class="thumb" type="button" data-hero-image="/assets/product-cinematic.png" aria-label="Cinematic stick and box view">
                 <img src="/assets/product-cinematic.png" alt="Prop stick and box">
               </button>
-              <button class="thumb" type="button" data-hero-image="/assets/inde-navarrette-obsession-chocolate.jpg" aria-label="Inde Navarrette holding chocolate bar">
+              <button class="thumb" type="button" data-hero-image="/assets/inde-navarrette-obsession-chocolate.jpg" aria-label="Film scene from Obsession">
                 <img src="/assets/inde-navarrette-obsession-chocolate.jpg" alt="Inde Navarrette in Obsession">
               </button>
               <button class="thumb" type="button" data-hero-image="/assets/product-lifestyle.png" aria-label="Atmospheric lifestyle display">
@@ -158,44 +162,37 @@ export function renderHomePage() {
           <!-- Right Column: High-Converting E-Commerce Buy Card -->
           <div class="shop-hero-buy">
             <div class="shop-meta-strip">
-              <div class="shop-rating" aria-label="Rated 4.9 out of 5 stars">
-                <span class="stars" aria-hidden="true">★★★★★</span>
-                <strong>4.9/5</strong>
-                <span class="review-count">(184 Reviews)</span>
-              </div>
               <span class="stock-indicator in-stock">
-                <span class="stock-dot"></span> In Stock &amp; Ready to Ship
+                <span class="stock-dot"></span> Available to order online
               </span>
             </div>
 
-            <p class="shop-eyebrow">From Curry Barker's „Obsession“ · TABI Cat Curiosities</p>
+            <p class="shop-eyebrow">Replica prop inspired by Curry Barker's 2026 film <em>Obsession</em></p>
             <h1 class="shop-product-title">One Wish <em>Willow™</em></h1>
-            <p class="shop-product-subtitle">The legendary screen-accurate chocolate bar &amp; occult prop stick from the 2026 psychological horror phenomenon <strong>Obsession</strong>.</p>
+            <p class="shop-product-subtitle">A collectible replica of the black two-piece willow prop and triangular presentation box shown in Curry Barker's horror film <strong>Obsession</strong>. Not edible chocolate.</p>
             
             <p class="shop-prop-slogan">“A sweet treat for your wish — You only get one wish!”</p>
 
             <div class="shop-pricing-box">
               <div class="price-row">
-                <span class="price-current" data-price-main>$26</span>
-                <s class="price-regular">$32</s>
-                <span class="price-badge-save">SAVE 19%</span>
+                <span class="price-current" data-price-main>${priceText}</span>
               </div>
-              <p class="price-caption">Complete Collector's Boxed Set · Worldwide Delivery</p>
+              <p class="price-caption">${priceText} · product price; final checkout total may vary by destination</p>
             </div>
 
             <div class="shop-inclusions">
               <span class="inclusions-heading">What's in the box:</span>
               <ul class="inclusions-list">
-                <li><span class="check-icon">✓</span> Screen-accurate vintage triangular candy box (TABI Cat Curiosities)</li>
-                <li><span class="check-icon">✓</span> Two-piece reconnectable matte black willow stick</li>
-                <li><span class="check-icon">✓</span> Certificate of authenticity with the 4 sacred wishing rules</li>
+                <li><span class="check-icon">✓</span> Triangular presentation box with film-inspired graphics</li>
+                <li><span class="check-icon">✓</span> Two-piece black replica prop stick that separates and reconnects</li>
+                <li><span class="check-icon">✓</span> Collectible display set inspired by Obsession (2026)</li>
               </ul>
             </div>
 
             <div class="shop-actions">
               <a class="button primary shop-buy-btn" data-buy-link href="https://buy.stripe.com/dRmbJ0aea2bYbXleyz9IQ05">
                 <svg class="cart-btn-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
-                <span>Order Boxed Set Now ($26)</span>
+                <span>View Checkout Total</span>
               </a>
               <a class="button secondary" href="/product">Product Specs &amp; Details</a>
             </div>
@@ -207,11 +204,11 @@ export function renderHomePage() {
               </div>
               <div class="trust-item">
                 <span class="trust-icon">✈</span>
-                <span>Worldwide Tracked Shipping</span>
+                <span>Shipping options at checkout</span>
               </div>
               <div class="trust-item">
                 <span class="trust-icon">↺</span>
-                <span>30-Day Guarantee</span>
+                <span>Final amount before payment</span>
               </div>
             </div>
 
@@ -231,7 +228,7 @@ export function renderHomePage() {
         <div class="spotlight-frame">
           <div class="spotlight-image-wrap">
             <img src="/assets/inde-navarrette-obsession-chocolate.jpg"
-                 alt="Inde Navarrette as Nikki holding the One Wish Willow Chocolate Bar in Curry Barker's film Obsession"
+                 alt="Film still from Curry Barker's Obsession (2026) showing the fictional One Wish Willow prop"
                  loading="lazy"
                  width="1280"
                  height="720">
@@ -265,7 +262,7 @@ export function renderHomePage() {
 
       <section class="notice reveal">
         <strong>Collector &amp; Film Lore Note:</strong>
-        <span>Official screen-accurate replica prop of the One Wish Willow chocolate bar as featured in Curry Barker's 2026 film <em>Obsession</em>. Hand-crafted for horror movie fans, memorabilia collectors, and unforgettable ritual gifting.</span>
+        <span>This product is a collectible prop replica inspired by the One Wish Willow artifact in Curry Barker's 2026 film <em>Obsession</em>. It is a display item, not edible chocolate, and is not represented here as an officially licensed film product.</span>
       </section>
 
       <section class="section steps-section" id="how-it-works">
@@ -362,8 +359,8 @@ export function renderHomePage() {
           </article>
           <article class="value-card reveal">
             <span class="icon">03</span>
-            <h3>Worldwide &amp; Secure</h3>
-            <p>Order with peace of mind through Stripe — encrypted checkout with buyer protection and fast shipping to your doorstep.</p>
+            <h3>Secure Checkout</h3>
+            <p>Continue to Stripe to review available destination, currency, shipping options, and final total before payment.</p>
           </article>
         </div>
       </section>
@@ -382,12 +379,12 @@ export function renderHomePage() {
           </div>
         </div>
         <div class="section-copy reveal">
-          <p class="eyebrow">Inside the Set</p>
+          <p class="eyebrow">Inside the Replica Set</p>
           <h2>The black willow stick and vintage triangular display box.</h2>
           <ul class="feature-list">
-            <li><span></span>Featured as the chocolate bar &amp; prop in Curry Barker's <em>Obsession</em></li>
+            <li><span></span>Inspired by the fictional willow prop in Curry Barker's <em>Obsession</em> (2026)</li>
             <li><span></span>Two-piece construction designed to separate and reconnect seamlessly</li>
-            <li><span></span>Vintage-inspired triangular presentation packaging by TABI Cat Curiosities</li>
+            <li><span></span>Vintage-inspired triangular presentation box with fictional TABI Cat Curiosities graphics</li>
             <li><span></span>Ideal for film nights, horror collections, photo moments, and memorable gifting</li>
           </ul>
           <a class="button primary" href="/product">View Product &amp; Order</a>
@@ -398,8 +395,8 @@ export function renderHomePage() {
         <div class="cta-panel reveal">
           <p class="eyebrow">Ready for Your Wish?</p>
           <h2>Give someone a wish they can hold.</h2>
-          <p class="section-lead">Complete boxed set · Ships worldwide · Secure Stripe checkout</p>
-          <div class="cta-price" data-price-main>$26</div>
+          <p class="section-lead">Collectible replica prop set · Shipping options and final total shown at Stripe checkout</p>
+          <div class="cta-price" data-price-main>${priceText}</div>
           <div class="hero-actions">
             <a class="button primary" href="/product">Order the Set</a>
             <a class="button secondary" href="#faq">Frequently Asked Questions</a>
@@ -414,12 +411,12 @@ export function renderHomePage() {
         </div>
         <div class="faq-list">
           <details class="reveal" open>
-            <summary>Is this the chocolate from the film „Obsession“?</summary>
-            <p>Yes! This exact One Wish Willow chocolate bar („A sweet treat for your wish – You only get one wish!“) is the iconic prop featured in Curry Barker's horror thriller <em>Obsession</em>, starring Inde Navarrette as Nikki.</p>
+            <summary>Is this edible chocolate from the film „Obsession“?</summary>
+            <p>No. This listing is for a collectible replica of the black two-piece One Wish Willow prop and triangular presentation box shown in Curry Barker's 2026 horror film <em>Obsession</em>. It is a display prop, not edible chocolate.</p>
           </details>
           <details class="reveal">
             <summary>What is TABI Cat Curiosities in the movie?</summary>
-            <p>In the film <em>Obsession</em>, TABI Cat Curiosities is the mysterious company that distributes the One Wish Willow. The name is an in-universe Easter egg referencing director Curry Barker's creative group <em>That's a Bad Idea (TABI)</em>.</p>
+            <p>TABI Cat Curiosities is the fictional novelty-company branding associated with the One Wish Willow prop in Curry Barker's 2026 film <em>Obsession</em>.</p>
           </details>
           <details class="reveal">
             <summary>What does the One Wish Willow represent in the story?</summary>
@@ -435,11 +432,11 @@ export function renderHomePage() {
           </details>
           <details class="reveal">
             <summary>Can I order from outside the United States or Europe?</summary>
-            <p>Yes! Orders are welcomed from all around the world. Stripe handles encrypted payment, and your shipping address is collected during checkout.</p>
+            <p>Available destinations and shipping options are shown by Stripe after you enter your delivery details. The final total is shown before payment.</p>
           </details>
           <details class="reveal">
             <summary>What currency will I be charged in?</summary>
-            <p>All prices are set at $26. Stripe displays the accurate local currency equivalent at checkout for international customers.</p>
+            <p>The listed item price is ${priceText}. Stripe may offer local currency options and shows the final total before payment; any conversion fees are shown in checkout.</p>
           </details>
         </div>
       </section>
@@ -448,19 +445,19 @@ export function renderHomePage() {
     <aside class="sticky-cta" id="stickyCta" aria-label="Quick product access">
       <div class="sticky-cta-copy">
         <strong>One Wish Willow</strong>
-        <span id="stickyPrice" data-price-main>$26</span>
+        <span id="stickyPrice" data-price-main>${priceText}</span>
       </div>
       <a class="button primary" href="/product">View Product</a>
     </aside>
   `;
 
   return renderLayout({
-    title: "One Wish Willow™ – Official Prop | Curry Barker's Film 'Obsession'",
-    description: "The screen-accurate One Wish Willow prop from Curry Barker's film 'Obsession' starring Inde Navarrette. Boxed replica set with wish stick. Ships worldwide.",
-    keywords: "Obsession movie, Curry Barker Obsession, One Wish Willow, Inde Navarrette Nikki, TABI Cat Curiosities, Obsession chocolate prop, Make a Wish chocolate bar, sweet treat for your wish, horror film replica",
+    title: `One Wish Willow Replica Prop from Obsession (2026) | ${priceText}`,
+    description: "Collectible One Wish Willow prop replica inspired by Curry Barker's 2026 horror film Obsession. Boxed set with a two-piece display stick and triangular presentation box; not edible chocolate.",
+    keywords: "One Wish Willow replica, Obsession 2026 movie prop, Curry Barker Obsession collectible, horror film prop replica, TABI Cat Curiosities prop",
     canonical: "https://www.obsessioncandy.com/",
     image: "https://www.obsessioncandy.com/assets/one-wish-willow-box-hands.jpg",
-    imageAlt: "One Wish Willow vintage prop packaging held in hands - Official prop from Curry Barker's Obsession",
+    imageAlt: "One Wish Willow prop replica and triangular presentation box inspired by Curry Barker's Obsession (2026)",
     structuredData,
     body
   });

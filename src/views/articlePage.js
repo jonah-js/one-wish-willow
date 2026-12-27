@@ -90,7 +90,7 @@ export function renderArticlePage(slug) {
           <div class="article-cta-panel">
             <span class="cta-mini-badge">As Seen in the Movie</span>
             <h3>Ready to Experience the One Wish Willow?</h3>
-            <p>Get the screen-accurate replica prop and triangular vintage box today. Every order includes the black two-piece wish stick and full presentation packaging.</p>
+            <p>Explore the collectible replica inspired by the One Wish Willow prop in <em>Obsession</em>. The boxed set includes a two-piece display stick and triangular presentation box.</p>
             <div class="cta-actions">
               <a class="button primary" href="/product">Order the Prop Set ($26)</a>
               <a class="button secondary" href="/">Explore Shop</a>

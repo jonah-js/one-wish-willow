@@ -26,12 +26,12 @@
       <h2>The Film Theorists &amp; Fan Community Theories</h2>
       <p>Since the movie's premiere, creators across YouTube, Reddit, and TikTok have dissected the lore of TABI Cat Curiosities. Analysis channels like <em>The Film Theorists</em> have explored whether the curse can ever be reversed, highlighting the chilling canonical rule: <strong>a wish only terminates upon the death of the person who wished it</strong>.</p>
 
-      <h2>From Cult Phenomenon to Screen-Accurate Replica</h2>
-      <p>Fans who fell in love with Rock Burwell's haunting 8-bit soundtrack jingle and the film's 1950s Americana aesthetic can now hold the physical piece of cinema history in their hands. The official One Wish Willow replica reproduces the exact triangular geometry, vintage candy bar typography, and screen-accurate composite willow stick.</p>
+      <h2>From Film Artifact to Collectible Replica</h2>
+      <p>Fans drawn to the film's retro candy-counter aesthetic can collect a movie-inspired display set. The replica includes a triangular presentation box and a two-piece black willow stick designed to separate and reconnect.</p>
       
       <div class="article-cta-box">
-        <h3>Claim Your Screen-Accurate One Wish Willow</h3>
-        <p>Complete boxed set including the reconnectable prop stick and authentic vintage triangular display box. Ships worldwide via secure Stripe checkout.</p>
+        <h3>Explore the One Wish Willow Replica</h3>
+        <p>The boxed set includes a reconnectable display prop and a vintage-style triangular presentation box. Check available shipping options and the final total at checkout.</p>
         <a class="button primary" href="/product">Order the Boxed Set ($26) &rarr;</a>
       </div>
     `
@@ -69,7 +69,7 @@
 
       <div class="article-cta-box">
         <h3>Step into the Ritual</h3>
-        <p>Order the authentic One Wish Willow replica boxed set today. Worldwide shipping with insured Stripe checkout.</p>
+        <p>Explore the One Wish Willow replica boxed set. Available shipping options and the final amount are shown at Stripe checkout.</p>
         <a class="button primary" href="/product">Explore the Set ($26) &rarr;</a>
       </div>
     `
@@ -100,7 +100,7 @@
       <ul class="article-rules-list">
         <li><strong>Organic Hand-Carved Texture:</strong> Crafted from premium weighted composite with a deep, satin-black sheen that catches candlelight beautifully.</li>
         <li><strong>Seamless Two-Piece Joint:</strong> Specially engineered internal friction connector allows the stick to be separated and rejoined infinitely without wearing down.</li>
-        <li><strong>Triangular Vintage Presentation Box:</strong> Authentic triangular geometry with period-accurate typography and TABI Cat Curiosities branding.</li>
+        <li><strong>Triangular Presentation Box:</strong> Vintage-inspired triangular packaging with graphics based on the fictional TABI Cat Curiosities in the film.</li>
       </ul>
 
       <div class="article-cta-box">
