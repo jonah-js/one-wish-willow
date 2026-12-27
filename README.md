@@ -34,6 +34,14 @@ No server-side API, Supabase, webhooks, or admin panel are required for this set
 
 ## Deploy
 
-The site is static HTML, CSS, and JavaScript. You can deploy the `public/` folder to any static host, or run `node server.js` on your own server.
+The site uses a Node.js server for rendered pages, articles, the dynamic sitemap, and the Merchant Center feed. Deploy the full project and run `node server.js`; deploying only `public/` will omit those routes.
 
 If you change the Stripe payment link later, update `public/scripts/config.js`.
+
+## Google Merchant Center
+
+The server exposes a Google Merchant Center RSS product feed at `https://www.obsessioncandy.com/merchant-feed.xml`. Add this URL as a scheduled-fetch product data source in Merchant Center. The feed provides the product ID, title, description, landing page, images, availability, USD price, condition, brand, and product type.
+
+Before enabling free listings, configure the real target countries, shipping services and prices, taxes, and return policy in Merchant Center. The feed intentionally does not invent GTIN or manufacturer part numbers; provide those only if assigned to the physical product. `OWW-REPLICA-001` is the merchant's internal product ID, not a GTIN. Google may require identifier details based on the product category and target country.
+
+The product page includes `Product` and `Offer` structured data for Google's merchant listings. Validate the live product URL with Google's Rich Results Test after each deployment. Eligibility does not guarantee display, and Merchant Center account verification and policy review are separate from the website feed.
