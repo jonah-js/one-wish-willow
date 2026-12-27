@@ -9,6 +9,7 @@ import { renderSuccessPage } from "./src/views/successPage.js";
 import { renderCancelPage } from "./src/views/cancelPage.js";
 import { generateSitemapXml } from "./src/views/sitemap.js";
 import { renderStoriesHub } from "./src/views/storiesHub.js";
+import { generateMerchantFeedXml } from "./src/views/merchantFeed.js";
 
 const publicDir = resolve(process.cwd(), "public");
 const port = Number(process.env.PORT || 3000);
@@ -64,6 +65,22 @@ createServer((req, res) => {
   // Dynamic XML Sitemap (Automatically includes all articles from articles.js)
   if (normalizedPathname === "/sitemap.xml") {
     const xml = generateSitemapXml("https://www.obsessioncandy.com");
+    const buffer = Buffer.from(xml, "utf8");
+    res.writeHead(200, {
+      "Content-Type": "application/xml; charset=utf-8",
+      "Content-Length": buffer.length,
+      "Cache-Control": "public, max-age=3600, must-revalidate"
+    });
+    if (req.method === "HEAD") {
+      res.end();
+      return;
+    }
+    res.end(buffer);
+    return;
+  }
+
+  if (normalizedPathname === "/merchant-feed.xml") {
+    const xml = generateMerchantFeedXml("https://www.obsessioncandy.com");
     const buffer = Buffer.from(xml, "utf8");
     res.writeHead(200, {
       "Content-Type": "application/xml; charset=utf-8",
